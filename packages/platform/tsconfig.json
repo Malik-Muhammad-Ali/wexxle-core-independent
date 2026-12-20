@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "tsBuildInfoFile": "dist/platform.tsbuildinfo"
+  },
+  "references": [
+    { "path": "../contracts" },
+    { "path": "../integration" },
+    { "path": "../persistence" },
+    { "path": "../runtime" }
+  ],
+  "include": ["src/**/*.ts"]
+}

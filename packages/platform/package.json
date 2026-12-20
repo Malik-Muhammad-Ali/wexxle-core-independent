@@ -1,0 +1,20 @@
+{
+  "name": "@wexxle/platform",
+  "version": "0.0.0-skeleton-v1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --build tsconfig.json",
+    "check": "tsc --build tsconfig.json --pretty false"
+  },
+  "dependencies": {
+    "@wexxle/contracts": "workspace:*",
+    "@wexxle/integration": "workspace:*",
+    "@wexxle/persistence": "workspace:*",
+    "@wexxle/runtime": "workspace:*"
+  }
+}

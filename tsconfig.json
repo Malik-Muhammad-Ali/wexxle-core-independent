@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/contracts" },
+    { "path": "./packages/runtime" },
+    { "path": "./packages/integration" },
+    { "path": "./packages/persistence" },
+    { "path": "./packages/platform" }
+  ]
+}

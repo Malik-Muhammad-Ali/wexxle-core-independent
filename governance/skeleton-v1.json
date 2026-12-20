@@ -1,0 +1,37 @@
+{
+  "phase": "Wexxle Core bootstrap",
+  "version": "skeleton-v1",
+  "doctrine": [
+    "governance-first architecture",
+    "contracts-first development",
+    "AxTAG is the core system primitive",
+    "append-only event semantics",
+    "audit-first ordering",
+    "tenant isolation mandatory",
+    "projections are never authoritative",
+    "recycled entities are immutable",
+    "no silent failures",
+    "no silent compensation",
+    "no hidden state",
+    "no direct mutation outside aggregate boundaries"
+  ],
+  "allowedScope": [
+    "repo structure",
+    "workspace bootstrap",
+    "package manifests",
+    "tsconfig layering",
+    "turbo configuration",
+    "governance manifests",
+    "placeholder verification scripts"
+  ],
+  "forbiddenScope": [
+    "runtime business logic",
+    "APIs",
+    "database schema",
+    "infrastructure",
+    "production deployment",
+    "frontend implementation",
+    "event processing implementation",
+    "persistence implementation"
+  ]
+}

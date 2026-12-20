@@ -1,0 +1,218 @@
+export {
+  addAxTagAttachmentRef,
+  createAxTagSnapshot,
+  denyAxTagRecall,
+  dropAxTagForPickup,
+  finalizeAxTagPickupAfterRecallWindow,
+  pickupDroppedAxTag,
+  proposeNextAggregateVersion,
+  requestAxTagVisibilityTransition,
+  replayAxTagTransferGovernance,
+  reclaimPickedUpAxTag,
+  requestAxTagRecall,
+  requireExchangeBeforeRecallRelease,
+  transferAxTagOwnership,
+  transitionAxTagLifecycle
+} from "./axtag/aggregate/index.js";
+export type {
+  AddAttachmentRefAggregateAccepted,
+  AddAttachmentRefAggregateInput,
+  AddAttachmentRefAggregateRejected,
+  AddAttachmentRefAggregateResult,
+  AxTagAggregateState,
+  AxTagOwnershipTransferRequest,
+  AxTagRecallGovernanceRef,
+  AxTagSnapshotFactory,
+  AxTagTrackingRights,
+  AxTagTransferGovernanceState,
+  CompleteAxTagAggregateState,
+  CreateAxTagSnapshotInput,
+  AcceptedOwnershipTransfer,
+  AcceptedPickup,
+  AcceptedRecallResolution,
+  DropGovernanceEvent,
+  FinalizePickupGovernanceEvent,
+  GovernedSpatialBinding,
+  OwnershipTransferGovernanceResult,
+  PickupGovernanceEvent,
+  PickupGovernanceResult,
+  PriorOwnerTrackingGovernance,
+  RecallResolutionResult,
+  ReclaimGovernanceEvent,
+  RejectedOwnershipTransfer,
+  RejectedPickup,
+  RejectedRecallResolution,
+  RequestVisibilityTransitionAggregateAccepted,
+  RequestVisibilityTransitionAggregateInput,
+  RequestVisibilityTransitionAggregateRejected,
+  RequestVisibilityTransitionAggregateResult,
+  TransferGovernanceEvent,
+  TransferGovernanceReplayEvent,
+  TransitionLifecycleAggregateAccepted,
+  TransitionLifecycleAggregateInput,
+  TransitionLifecycleAggregateRejected,
+  TransitionLifecycleAggregateResult
+} from "./axtag/aggregate/index.js";
+export {
+  handleAddAttachmentRef,
+  handleRequestVisibilityTransition,
+  handleTransitionLifecycle
+} from "./axtag/commands/index.js";
+export type {
+  AddAttachmentRefAccepted,
+  AddAttachmentRefRejected,
+  AddAttachmentRefResult,
+  CommandAcceptedResult,
+  CommandHandler,
+  CommandHandlerContext,
+  CommandRejectedResult,
+  CommandResult,
+  HandleAddAttachmentRefInput,
+  HandleRequestVisibilityTransitionInput,
+  HandleTransitionLifecycleInput,
+  RequestVisibilityTransitionAccepted,
+  RequestVisibilityTransitionRejected,
+  RequestVisibilityTransitionResult,
+  TransitionLifecycleAccepted,
+  TransitionLifecycleRejected,
+  TransitionLifecycleResult
+} from "./axtag/commands/index.js";
+export {
+  AggregateIdentityMismatchError,
+  RecycledAggregateTerminalError,
+  ReplayOrderError,
+  VersionConflictError
+} from "./axtag/errors/index.js";
+export type {
+  AggregateNotFoundFailure,
+  AggregateRecycledFailure,
+  AggregateTypeMismatchFailure,
+  AuditAnchorMissingFailure,
+  CommandFailure,
+  CommandFailureCode,
+  CommandMalformedFailure,
+  DuplicateCommandFailure,
+  EventContractViolationFailure,
+  IdempotencyConflictFailure,
+  InvariantViolationFailure,
+  TenantViolationFailure,
+  UnauthorizedFailure,
+  UnhandledCommandErrorFailure,
+  VersionConflictFailure as CommandVersionConflictFailure,
+  VisibilityProofInvalidFailure,
+  VisibilityProofMissingFailure
+} from "./axtag/errors/index.js";
+export {
+  applyAxTagEvent,
+  createEmptyAxTagAggregateState,
+  describeEventSchemaEvolutionContract
+} from "./axtag/events/index.js";
+export type {
+  EventSchemaEvolutionContractDescriptor,
+  EventSchemaEvolutionContractInput
+} from "./axtag/events/index.js";
+export {
+  createExplicitReplayIntegrityFailure,
+  createInMemoryAppendOnlyEventStore,
+  describeAccessAuthorityContract,
+  describeAggregateIdentityContract,
+  describeEvidenceIntegrityContract,
+  describeLifecycleAuthorityContract,
+  describeOwnershipAuthorityContract,
+  describeProjectionSemanticsContract,
+  describeRuntimeAuthorityContract,
+  describeSnapshotSemanticsContract,
+  describeTemporalOrderingContract,
+  describeTransferAuthorityContract,
+  describeVisibilityAuthorityContract,
+  generateReplayHashFromEvents,
+  stableReplayString
+} from "./axtag/event-store/index.js";
+export type {
+  AccessAuthorityContractDescriptor,
+  AccessAuthorityContractDescriptorInput,
+  AggregateIdentityContractDescriptor,
+  AggregateIdentityContractDescriptorInput,
+  EvidenceIntegrityContractDescriptor,
+  EvidenceIntegrityContractDescriptorInput,
+  ExplicitReplayIntegrityFailure,
+  InMemoryAppendOnlyEventStore,
+  InMemoryEventRecord,
+  LifecycleAuthorityContractDescriptor,
+  LifecycleAuthorityContractDescriptorInput,
+  OwnershipAuthorityContractDescriptor,
+  OwnershipAuthorityContractDescriptorInput,
+  ProjectionSemanticsContractDescriptor,
+  ProjectionSemanticsContractDescriptorInput,
+  RebuildableSnapshot,
+  RuntimeAuthorityContractDescriptor,
+  RuntimeAuthorityContractDescriptorInput,
+  SnapshotSemanticsContractDescriptor,
+  SnapshotSemanticsContractDescriptorInput,
+  TemporalOrderingContractDescriptor,
+  TemporalOrderingContractDescriptorInput,
+  TransferAuthorityContractDescriptor,
+  TransferAuthorityContractDescriptorInput,
+  VisibilityAuthorityContractDescriptor,
+  VisibilityAuthorityContractDescriptorInput,
+  ReplayCheckpoint,
+  ReplayHash,
+  ReplayWindow
+} from "./axtag/event-store/index.js";
+export type {
+  AggregateExecutionAccepted,
+  AggregateExecutionContract,
+  AggregateExecutionRejected,
+  AggregateExecutionResult,
+  AssignedEventVersion,
+  AuditAnchorIntent,
+  IdempotencyAccepted,
+  IdempotencyConflict,
+  IdempotencyDecision,
+  IdempotencyDuplicate,
+  IdempotencyNotChecked,
+  VersionAssignment,
+  VersionAssignmentContract
+} from "./axtag/orchestration/index.js";
+export {
+  createFileBackedAppendAdapter,
+  createInMemoryPersistenceAdapter,
+  detectDurableEvidenceCorruption,
+  planExternalPersistenceBoundary,
+  rebuildProjectionFromDurableEvidence,
+  restoreAxTagFromColdStart,
+  validateRecoveryIntegrityBeforeRestoration
+} from "./axtag/persistence/index.js";
+export type {
+  ColdStartReplayRestorationInput,
+  ColdStartReplayRestorationResult,
+  DurableEvidenceCorruptionDetectionInput,
+  DurableEvidenceCorruptionDetectionResult,
+  DurableEvidenceCorruptionFinding,
+  ExternalPersistenceBoundaryPlan,
+  ExternalPersistenceBoundaryPlanInput,
+  ExternalPersistenceEvidenceExportPlan,
+  FileBackedAppendAdapter,
+  FileBackedAppendAdapterInput,
+  InMemoryEventAppendAccepted,
+  InMemoryEventAppendRejected,
+  InMemoryEventAppendRequest,
+  InMemoryEventAppendResult,
+  InMemoryEventStreamReadResult,
+  InMemoryPersistenceAdapter,
+  InMemoryPersistenceBoundaryFailure,
+  InMemoryReplayCheckpointLoadResult,
+  InMemoryReplayCheckpointPersistResult,
+  InMemorySnapshotLoadResult,
+  InMemorySnapshotPersistResult,
+  PersistenceBoundaryFailureCode,
+  ProjectionRebuildInput,
+  ProjectionRebuildResult,
+  RebuiltProjectionIdentity,
+  RecoveryIntegrityValidationFailure,
+  RecoveryIntegrityValidationInput,
+  RecoveryIntegrityValidationResult
+} from "./axtag/persistence/index.js";
+export {
+  replayAxTagAggregateFromEvents
+} from "./axtag/replay/index.js";
